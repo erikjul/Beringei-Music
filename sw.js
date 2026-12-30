@@ -1,5 +1,5 @@
 // Beringei Music service worker: app shell offline + saved songs with seek support.
-const SHELL_CACHE = 'bm-shell-v5';
+const SHELL_CACHE = 'bm-shell-v6';
 const AUDIO_CACHE = 'bm-audio';
 const SHELL = ['./', 'index.html', 'logo.webp', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
